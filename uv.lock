@@ -1406,7 +1406,7 @@ requires-dist = [
     { name = "async-timeout", specifier = ">=4.0.2" },
     { name = "asyncio", specifier = ">=3.4.3" },
     { name = "homeassistant", specifier = ">=2026.10.1" },
-    { name = "kingspan-connect-sensor", specifier = ">=4.4.0,<5.0.0" },
+    { name = "kingspan-connect-sensor", specifier = ">=4.4.0,<6.0.0" },
     { name = "mypy" },
     { name = "probatio" },
     { name = "pylint" },
@@ -1746,7 +1746,7 @@ wheels = [
 
 [[package]]
 name = "kingspan-connect-sensor"
-version = "4.6.3"
+version = "5.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -1754,9 +1754,9 @@ dependencies = [
     { name = "requests" },
     { name = "zeep" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/51/83/ce3f81029f8aedec2438c2d7f92ba330eb05858c31aa1c8184fdca8ebf47/kingspan_connect_sensor-4.6.3.tar.gz", hash = "sha256:ca561349df225c35e47ab3a151a95f18e031427df8ff943fe63dbcff323d9e13", size = 20682, upload-time = "2026-10-28T16:24:11.545Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/22/24/48948224a83a859afb8b6b12b69295ae1e73167ac2e5ce60d4fbb2cfc41d/kingspan_connect_sensor-5.0.0.tar.gz", hash = "sha256:66cc02b1be9d5699a8ef3cffcc64cc775878bf0b2331a5a33c892e513f1f9e03", size = 22137, upload-time = "2026-11-25T12:57:32.432Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4a/d7/f7b22a4ca3555018a78813afad7a9df61238c005a58ebc48042f3797afa3/kingspan_connect_sensor-4.6.3-py3-none-any.whl", hash = "sha256:fbcb7da0c3fe47860c18809efb1cd7b89ac35c2881661bf70fd5080850cea639", size = 15922, upload-time = "2026-10-28T16:24:10.335Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/c2/85446217da861bcb365ad57527c04b92743b058658d80e3c6f86f26d5eda/kingspan_connect_sensor-5.0.0-py3-none-any.whl", hash = "sha256:98ca88a61963a82480d9adc91cd3eef5a8ef3fa9e167c41b399fde7a1ac9e3bf", size = 15993, upload-time = "2026-11-25T12:57:31.432Z" },
 ]
 
 [[package]]
