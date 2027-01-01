@@ -15,7 +15,7 @@ repos:
         additional_dependencies: [ homeassistant==2026.11.3, kingspan-connect-sensor, fabric, toml ]
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.1
+    rev: v2.5.0
     hooks:
       - id: mypy
         args: [ --config-file, pyproject.toml ]
